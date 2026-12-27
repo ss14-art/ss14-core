@@ -1,6 +1,6 @@
 # Open-Space contribution guidelines
 
-[Open-Space](https://github.com/Russian-Colonial-Marines/open-space) syncs from [Arcane Station](https://github.com/ArcaneSS14/arcane-new), which inherits from TraumaStation and SS14. Read [AGENTS.md](AGENTS.md), the relevant scoped guide and the matching workflow in `.agents/SCENARIOS.md`. `.agents/CATALOG.md` routes task-specific skills.
+[Open-Space](https://github.com/ss14-art/ss14-core) syncs from [Arcane Station](https://github.com/ArcaneSS14/arcane-new), which inherits from TraumaStation and SS14. Read [AGENTS.md](AGENTS.md), the relevant scoped guide and the matching workflow in `.agents/SCENARIOS.md`. `.agents/CATALOG.md` routes task-specific skills.
 
 ## Contribution basics
 

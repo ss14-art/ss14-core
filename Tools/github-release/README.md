@@ -8,7 +8,7 @@
 
 ## Watchdog
 
-В конфигурации Watchdog дополните **существующую** запись инстанса. Сохраните его имя, порт, токен и остальные настройки. Для репозитория Russian-Colonial-Marines/open-space фрагмент выглядит так:
+В конфигурации Watchdog дополните **существующую** запись инстанса. Сохраните его имя, порт, токен и остальные настройки. Для репозитория ss14-art/ss14-core фрагмент выглядит так:
 
 ```yaml
 Servers:
@@ -16,7 +16,7 @@ Servers:
     open-space:
       UpdateType: Manifest
       Updates:
-        ManifestUrl: https://github.com/Russian-Colonial-Marines/open-space/releases/latest/download/manifest.json
+        ManifestUrl: https://github.com/ss14-art/ss14-core/releases/latest/download/manifest.json
 ```
 
 Примените конфигурацию при перезапуске Watchdog и запустите обычную проверку обновлений инстанса. Для первого запуска должен существовать хотя бы один опубликованный игровой релиз. Latest этого репозитория должен указывать на релиз с игровым манифестом. Каждый манифест описывает одну версию. Чтобы закрепить или вернуть конкретную сборку, укажите её адрес `releases/download/build-<полный SHA>/manifest.json` и снова проверьте обновления.

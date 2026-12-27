@@ -19,7 +19,7 @@
 
 ## Лицензионное соглашение
 <!-- Отметку ставит автор PR после ознакомления с лицензионным соглашением Open-Space. -->
-- [ ] Я прочитал(а) и принимаю условия [Contributor License Agreement](https://github.com/Russian-Colonial-Marines/open-space/blob/master/LICENSE-CLA.TXT).
+- [ ] Я прочитал(а) и принимаю условия [Contributor License Agreement](https://github.com/ss14-art/ss14-core/blob/master/LICENSE-CLA.TXT).
 
 **Изменения**
 <!-- Только для изменений, заметных игрокам. Отметьте ровно один пункт из Feature, Fix и Tweak в разделе «Тип PR». Раскомментируйте нужные записи и удалите лишние. Категории: add, remove, tweak, fix.
