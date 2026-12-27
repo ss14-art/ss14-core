@@ -1,0 +1,304 @@
+{
+  "repo_notes": [
+    {
+      "content": ""
+    }
+  ],
+  "pages": [
+    {
+      "title": "Project Overview",
+      "purpose": "High-level introduction to ss14-core (the Starlight fork of Space Station 14): what it is, its architecture, key subsystems, and how to navigate the wiki. Links to all major child sections.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Getting Started & Repository Layout",
+      "purpose": "How to clone, build, and run the project. Explains the top-level directory structure (Content.Server, Content.Client, Content.Shared, Resources, RobustToolbox submodule, Tools), project files, and the .NET 10 toolchain requirement.",
+      "parent": "Project Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "CI/CD Pipeline & Automation",
+      "purpose": "Covers GitHub Actions workflows: build-test-debug, publish, yaml-linter, validate-rsis, rsi-diff, validate_mapfiles, discord-publish, and the changelog automation scripts. Explains the publish pipeline for multi-platform server/client packages.",
+      "parent": "Project Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Changelog & Credits Systems",
+      "purpose": "Documents the YAML-based changelog pipeline (Changelog.yml, ChangelogStarlight.yml, Admin.yml, Maps.yml, Rules.yml), the manual_changelog.py and update_changelog.py tools, PR-based ID generation, Discord/RSS notification, and the Patreon/GitHub credits tooling.",
+      "parent": "Project Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "AI Agent & Developer Tooling",
+      "purpose": "Explains the .agents/ instruction layer (rules, skills, Codex plugin), .claude/.cursor/.coderabbit configs, BuildChecker git hooks, Scripts/ build/run helpers, Content.Docfx API documentation generation, and the ss14-art-edit marker convention for upstream-safe changes.",
+      "parent": "Project Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Core Architecture & ECS Framework",
+      "purpose": "Overview of the Entity-Component-System architecture built on RobustToolbox, the client/server/shared project split, IoC dependency injection, and how game state flows through the system. Links to child pages for each major subsystem.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Client-Server-Shared Split & Networking",
+      "purpose": "Explains the three-assembly model (Content.Client, Content.Server, Content.Shared), AutoNetworkedField/AutoGenerateComponentState patterns, prediction, PVS chunking, and how events are raised across the network boundary.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Configuration Variables (CCVars)",
+      "purpose": "Documents the CCVar system: how CVars are declared in CCVars.cs and its partial files (CCVars.Movement.cs, CCVars.Atmos.cs, CCVars.Interface.cs, etc.), how they are read at runtime, and key variables that control game behaviour.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Prototype & Data System",
+      "purpose": "Covers the YAML prototype pipeline: how entity prototypes, tags, recipes, and other data files are loaded, validated by the YAMLLinter, and referenced via ProtoId<T>. Includes migration.yml for prototype renames.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Interaction, Verbs & Action Systems",
+      "purpose": "Documents SharedInteractionSystem (range checks, use-delay, in-reach validation), the Verb system (context menus, VerbCategory), SharedActionsSystem (action containers, action buttons, UI controller), and the ActionBlocker system.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Inventory, Storage & Equipment",
+      "purpose": "Covers SharedStorageSystem (grid-based storage UI, item sizing), InventorySystem (slot equipping/unequipping, templates), HandsSystem, StationSpawningSystem (starting gear pipeline), and the SwitchableEquipModeSystem belt interaction.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Round Lifecycle & Game Rules",
+      "purpose": "Overview of how a round starts, runs, and ends: GameTicker state machine, preset selection, map loading, player spawning, antagonist selection, station events, and voting. Links to child pages for each phase.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "GameTicker & Lobby",
+      "purpose": "Deep dive into GameTicker (RoundFlow, Spawning, GamePreset, Lobby, CVars partial files), GameRunLevel state transitions, map preloading, the LobbyState UI, TickerLobbyStatusEvent synchronization, and SpecialLobbyContentSystem.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Game Presets, Events & Scheduling",
+      "purpose": "Documents game_presets.yml, secret_weights.yml, BasicStationEventScheduler, RampingStationEventScheduler, DynamicRule, entityTable selectors, and the Alpha/Beta population scaling system for Starlight servers.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Antagonist Rules & Objectives",
+      "purpose": "Covers the AntagSelectionSystem, NukeopsRuleSystem, TraitorRuleSystem, RevolutionaryRuleSystem, ZombieRuleSystem, DragonRuleSystem, objective groups, StealConditionSystem, KillPersonConditionSystem, and playtime requirements.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Station, Jobs & Player Records",
+      "purpose": "Documents StationSystem, StationJobsSystem (job assignment, overflow), StationSpawningSystem, StationRecordsSystem, CriminalRecordsConsoleSystem, CharacterRecordsSystem, ServerPreferencesManager, and the character selection flow.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Voting & Round End",
+      "purpose": "Covers VoteManager (map votes, preset votes, kick votes), CommunicationsConsoleSystem (emergency shuttle calls), RoundEndSystem, and Discord webhook notifications for round start/end.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Starlight-Exclusive Systems",
+      "purpose": "Overview of all major gameplay systems added by the Starlight fork that do not exist in upstream SS14. Links to child pages covering antagonists, species, medical, economy, and other unique features.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Starlight Antagonists",
+      "purpose": "Documents all Starlight-exclusive antagonist systems: VampireSystem (classes: Dantalion, Umbrae, Hemomancer, Gargantua, blood pools), DevilSystem (InfernalContract, damnations, soul trading), CosmicCult (Monument, glyphs, finale), Shadekin (null-space, dark portals, Brighteye), Railroading (card-based objectives), Terminator, and Abductor.",
+      "parent": "Starlight-Exclusive Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Starlight Species",
+      "purpose": "Documents all Starlight-exclusive playable species: Lagomorph, Resomi, Shadekin, Thaven (mood system), Vulpkanin, Felionoid, Avali, Cyclorite, Elf, Abductor, Terminator. Covers LanguageSystem (LanguagePrototype, ObfuscationMethods, TranslatorImplantSystem) and species-specific traits.",
+      "parent": "Starlight-Exclusive Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Surgery & Advanced Medical",
+      "purpose": "Documents the Starlight surgery system (SurgerySystem.Steps, SharedSurgerySystem, organ/limb components, surgery UI), LimbDamageSystem, BodyScannerSystem, xenobiology (SlimeSystem, SlimeExtractSystem, XenobiologyConsoleSystem, potions), and CryoTeleportationSystem.",
+      "parent": "Starlight-Exclusive Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Economy, Plumbing & Unique Mechanics",
+      "purpose": "Covers the Starlight economy system (SalarySystem, ItemPriceManager, ATM), the plumbing network (PlumbingFilter, PillPress, Reactor, SmartDispenser, Synthesizer), VentCrawl system, TextToSpeech (TTSSystem, TTSClient, voice prototypes), NullSpace system, and the Supermatter crystal.",
+      "parent": "Starlight-Exclusive Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "NullLink Player Management",
+      "purpose": "Documents the NullLink subsystem: NullLinkPlayerManager (achievements, playtime, resources, roles, titles, admin linking), achievement prototypes, server recognition prototypes, role requirement prototypes, and cross-round persistence.",
+      "parent": "Starlight-Exclusive Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Starlight Maps & Stations",
+      "purpose": "Documents the Starlight-exclusive station maps (Hotel, Lobster, Silica, Orwell, Oasis, Manor, Cluster, Starboard, Bagel, Kiloton, Cog, Box, Fland, Leth, Prism, Ming, Sepultum, etc.), shuttle maps, CentComm outposts, the trading outpost, and the map pool/rotation configuration.",
+      "parent": "Starlight-Exclusive Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Gameplay Systems",
+      "purpose": "Overview of the core gameplay mechanics shared across all game modes: combat, movement, atmospherics, power, chemistry, and more. Links to child pages for each domain.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Combat: Weapons, Projectiles & Explosions",
+      "purpose": "Documents SharedGunSystem (ballistic, revolver, chamber-magazine, hitscan), SharedMeleeWeaponSystem, projectile embedding, ReflectSystem (energy sword reflection), ExplosionSystem (tile-flood, grid-map, airtight processing), grenade prototypes, and stun/knockdown mechanics.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Movement, Physics & Doors",
+      "purpose": "Covers SharedMoverController (input relay, friction, jetpack), ClimbSystem, SharedDoorSystem (airlock wires, firelock, bolt wire actions), access reader system, door remote, and the movement speed modifier system.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Atmospherics & Power",
+      "purpose": "Documents the atmosphere simulation (AtmosphereSystem, Monstermos, gas reactions, vent pumps, scrubbers, filters, mixers, AirAlarmSystem, FirelockSystem), power grid (ApcSystem, SMES, substations, generators, cables), gas tanks, canisters, and the Supermatter engine.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Chemistry & Medical",
+      "purpose": "Covers the reagent/solution system (SharedSolutionContainerSystem, reactions, metabolism), medicine and toxin prototypes, ChemMasterSystem, ReagentDispenserSystem, HealthAnalyzerSystem, CryoPodSystem, cloning, biomass reclaimer, and the botany/hydroponics system.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Fabrication & Research",
+      "purpose": "Documents the lathe system (BaseLathe, Autolathe, Protolathe, CircuitImprinter, ExosuitFabricator), LatheRecipePrototype, technology disciplines (Industrial, Arsenal, Experimental), ResearchClient/TechnologyDatabase sync, mech fabrication, and borg module production.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    }
+  ]
+}
