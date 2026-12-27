@@ -1,4 +1,4 @@
-export const claCheckbox = "Я прочитал(а) и принимаю условия [Contributor License Agreement](https://github.com/Russian-Colonial-Marines/open-space/blob/master/LICENSE-CLA.TXT).";
+export const claCheckbox = "Я прочитал(а) и принимаю условия [Contributor License Agreement](https://github.com/ss14-art/ss14-core/blob/master/LICENSE-CLA.TXT).";
 const entryTypes = { add: "Add", remove: "Remove", fix: "Fix", tweak: "Tweak" };
 
 export function readDescription(body, login) {

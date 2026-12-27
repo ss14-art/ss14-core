@@ -7,7 +7,7 @@
 
 **Русскоязычный форк Space Station 14 на базе Trauma Station**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Open--Space-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Russian-Colonial-Marines/open-space)
+[![GitHub](https://img.shields.io/badge/GitHub-Open--Space-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ss14-art/ss14-core)
 [![.NET SDK](https://img.shields.io/badge/.NET%20SDK-10-512bd4?style=for-the-badge&logo=dotnet&logoColor=white)](./global.json)
 [![Steam](https://img.shields.io/badge/Steam-SS14-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1255460/Space_Station_14/)
 
@@ -19,7 +19,7 @@
 
 ## О проекте
 
-**Open-Space** — форк [Arcane Station](https://github.com/ArcaneSS14/arcane-new). Arcane, в свою очередь, форк [Trauma Station](https://github.com/Trauma-Station/Trauma-Station) на движке [QuietToolbox](https://github.com/Trauma-Station/QuietToolbox).
+**Open-Space** — форк [Arcane Station](https://github.com/ArcaneSS14/arcane-new). Arcane, в свою очередь, форк [Trauma Station](https://github.com/Trauma-Station/Trauma-Station) на движке [QuietToolbox](https://github.com/Trauma-Station/QuietToolbox). Сервер Open-Space использует [Space-Toolbox](https://github.com/ss14-art/Space-Toolbox). Клиентский движок лаунчер загружает с CDN Space Wizards.
 
 В основе лежат [Space Station 14](https://github.com/space-wizards/space-station-14) и [Goob Station](https://github.com/Goob-Station/Goob-Station). Через Arcane проект наследует опыт русскоязычного [Orion Station 14](https://github.com/AtaraxiaSpaceFoundation/Orion-Station-14) и идеи [/tg/station](https://github.com/tgstation/tgstation) и [Shiptest](https://github.com/shiptest-ss13/Shiptest).
 
@@ -32,8 +32,8 @@
 ### 1. Скачать и собрать
 
 ```sh
-git clone https://github.com/Russian-Colonial-Marines/open-space.git
-cd open-space
+git clone https://github.com/ss14-art/ss14-core.git
+cd ss14-core
 git submodule update --init --recursive
 dotnet build SpaceStation14.slnx -c Tools
 ```
@@ -59,7 +59,7 @@ dotnet run --project Content.Trauma.Client/Content.Trauma.Client.csproj -c Tools
 
 ## Участие
 
-Нашли баг или хотите предложить идею? [Откройте задачу](https://github.com/Russian-Colonial-Marines/open-space/issues/new/choose). Перед первым PR прочитайте [правила участия](./CONTRIBUTING.md) и [шаблон PR](./.github/PULL_REQUEST_TEMPLATE.md).
+Нашли баг или хотите предложить идею? [Откройте задачу](https://github.com/ss14-art/ss14-core/issues/new/choose). Перед первым PR прочитайте [правила участия](./CONTRIBUTING.md) и [шаблон PR](./.github/PULL_REQUEST_TEMPLATE.md).
 
 [Скачать клиент SS14](https://spacestation14.com/about/download/) · [Документация SS14](https://docs.spacestation14.io/)
 
@@ -67,7 +67,7 @@ dotnet run --project Content.Trauma.Client/Content.Trauma.Client.csproj -c Tools
 
 | Ресурс | Описание |
 | --- | --- |
-| [GitHub](https://github.com/Russian-Colonial-Marines/open-space) | Исходный код, задачи и PR. |
+| [GitHub](https://github.com/ss14-art/ss14-core) | Исходный код, задачи и PR. |
 | [Правила участия](./CONTRIBUTING.md) | Руководство для контрибьюторов. |
 
 ## Лицензия

@@ -7,7 +7,7 @@
 
 **A Russian-language Space Station 14 fork based on Trauma Station**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Open--Space-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Russian-Colonial-Marines/open-space)
+[![GitHub](https://img.shields.io/badge/GitHub-Open--Space-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ss14-art/ss14-core)
 [![.NET SDK](https://img.shields.io/badge/.NET%20SDK-10-512bd4?style=for-the-badge&logo=dotnet&logoColor=white)](./global.json)
 [![Steam](https://img.shields.io/badge/Steam-SS14-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1255460/Space_Station_14/)
 
@@ -19,7 +19,7 @@
 
 ## About
 
-**Open-Space** forks [Arcane Station](https://github.com/ArcaneSS14/arcane-new). Arcane is itself a fork of [Trauma Station](https://github.com/Trauma-Station/Trauma-Station) and runs on [QuietToolbox](https://github.com/Trauma-Station/QuietToolbox).
+**Open-Space** forks [Arcane Station](https://github.com/ArcaneSS14/arcane-new). Arcane is itself a fork of [Trauma Station](https://github.com/Trauma-Station/Trauma-Station) and runs on [QuietToolbox](https://github.com/Trauma-Station/QuietToolbox). The Open-Space server uses [Space-Toolbox](https://github.com/ss14-art/Space-Toolbox). The launcher downloads the client engine from the Space Wizards CDN.
 
 The project builds on [Space Station 14](https://github.com/space-wizards/space-station-14) and [Goob Station](https://github.com/Goob-Station/Goob-Station). Through Arcane it draws on the Russian-language [Orion Station 14](https://github.com/AtaraxiaSpaceFoundation/Orion-Station-14) and ideas from [/tg/station](https://github.com/tgstation/tgstation) and [Shiptest](https://github.com/shiptest-ss13/Shiptest).
 
@@ -32,8 +32,8 @@ Install [Git](https://git-scm.com/downloads) and [.NET 10 SDK](https://dotnet.mi
 ### 1. Clone and build
 
 ```sh
-git clone https://github.com/Russian-Colonial-Marines/open-space.git
-cd open-space
+git clone https://github.com/ss14-art/ss14-core.git
+cd ss14-core
 git submodule update --init --recursive
 dotnet build SpaceStation14.slnx -c Tools
 ```
@@ -59,7 +59,7 @@ If the client does not connect automatically, wait for the server to start and c
 
 ## Contributing
 
-Found a bug or have an idea? [Open an issue](https://github.com/Russian-Colonial-Marines/open-space/issues/new/choose). Before your first PR, read the [contribution guide](./CONTRIBUTING.md) and [PR template](./.github/PULL_REQUEST_TEMPLATE.md).
+Found a bug or have an idea? [Open an issue](https://github.com/ss14-art/ss14-core/issues/new/choose). Before your first PR, read the [contribution guide](./CONTRIBUTING.md) and [PR template](./.github/PULL_REQUEST_TEMPLATE.md).
 
 [Download the SS14 client](https://spacestation14.com/about/download/) · [SS14 documentation](https://docs.spacestation14.io/)
 
@@ -67,7 +67,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/Russian-Colonial
 
 | Resource | Description |
 | --- | --- |
-| [GitHub](https://github.com/Russian-Colonial-Marines/open-space) | Source code, issues and pull requests. |
+| [GitHub](https://github.com/ss14-art/ss14-core) | Source code, issues and pull requests. |
 | [Contribution guide](./CONTRIBUTING.md) | Guidelines for contributors. |
 
 ## License

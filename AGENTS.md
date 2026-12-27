@@ -35,7 +35,7 @@ Select skills from the actual requested change, not from hypothetical side effec
 
 For work in any root `Content.*` project, use `Modules/CATALOG.md` to find its owner and project guide, then read that linked guide when its source area is relevant. Those guides are stored under `Modules/` for organization and are not discovered automatically as the nearest `AGENTS.md` for root project files. Runtime projects remain at the repository root; use their project references and existing owner guidance rather than expecting a `module.yml` under `Modules/`.
 
-This is [Open-Space](https://github.com/Russian-Colonial-Marines/open-space). The working fork is `cryals/open-space`; our immediate sync source is `ArcaneSS14/arcane-new`. TraumaStation, QuietToolbox, Goobstation and vanilla SS14 are upstream of that layer. Verify the actual remotes before a sync. See `CONTRIBUTING.md` and `.agents/rules/fork-trajectory-priority.md`.
+This is [Open-Space](https://github.com/ss14-art/ss14-core). Our immediate sync source is `ArcaneSS14/arcane-new`. TraumaStation, QuietToolbox, Goobstation and vanilla SS14 are upstream of that layer. Verify the actual remotes before a sync. See `CONTRIBUTING.md` and `.agents/rules/fork-trajectory-priority.md`.
 
 ## Targeted discovery
 
