@@ -10,6 +10,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Open--Space-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ss14-art/ss14-core)
 [![.NET SDK](https://img.shields.io/badge/.NET%20SDK-10-512bd4?style=for-the-badge&logo=dotnet&logoColor=white)](./global.json)
 [![Steam](https://img.shields.io/badge/Steam-SS14-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1255460/Space_Station_14/)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/ss14-art/ss14-core)
 
 [О проекте](#о-проекте) · [Быстрый старт](#быстрый-старт) · [Участие](#участие) · [Ресурсы для разработчиков](#ресурсы-для-разработчиков) · [Лицензия](#лицензия) · [English](./README-EN.md)
 
