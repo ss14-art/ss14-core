@@ -49,7 +49,13 @@ internal readonly struct BoardThread
         if (_delta.LengthSquared() < 1)
             return;
 
+        // Open-Space-Edit-Start: Match the pinned engine color contract.
+#if OPENSPACE_TOOLBOX_SRGB
         var ink = color * handle.Modulate;
+#else
+        var ink = Color.FromSrgb(color * handle.Modulate);
+#endif
+        // Open-Space-Edit-End
         var edge = ink.WithAlpha(0f);
         // Three connected strips: a solid cord and a one-pixel alpha falloff on each side.
         var n = 0;
