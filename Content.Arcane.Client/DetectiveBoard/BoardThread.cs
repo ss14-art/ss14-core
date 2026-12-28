@@ -49,7 +49,7 @@ internal readonly struct BoardThread
         if (_delta.LengthSquared() < 1)
             return;
 
-        var ink = Color.FromSrgb(color * handle.Modulate);
+        var ink = color * handle.Modulate;
         var edge = ink.WithAlpha(0f);
         // Three connected strips: a solid cord and a one-pixel alpha falloff on each side.
         var n = 0;

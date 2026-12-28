@@ -60,11 +60,12 @@ public sealed partial class SpaceLightSystem : EntitySystem
         }
     }
 
-    private static Color ParseSpaceLightColor(string value)
+    internal static Color ParseSpaceLightColor(string value)
     {
         if (!Color.TryFromHex(value, out var color))
             color = Color.FromHex(CCVars.DefaultSpaceLightColor);
 
-        return Color.FromSrgb(color);
+        // RobustToolbox 300 expects map ambient light in sRGB.
+        return color;
     }
 }

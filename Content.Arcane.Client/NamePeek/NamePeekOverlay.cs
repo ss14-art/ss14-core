@@ -123,7 +123,7 @@ public sealed class NamePeekOverlay : Overlay
         {
             var tint = nightVision.LightingColor;
             // Night vision adds a lit baseline before point lights are drawn.
-            nightVisionFloor = _lightLevel.ColorToLevel(Color.FromSrgb(tint)) * tint.A;
+            nightVisionFloor = _lightLevel.ColorToLevel(tint) * tint.A;
         }
 
         args.DrawingHandle.SetTransform(Matrix3x2.Identity);
