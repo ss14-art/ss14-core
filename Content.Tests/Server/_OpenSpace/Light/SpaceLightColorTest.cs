@@ -1,6 +1,7 @@
 using Content.Server.Light.EntitySystems;
 using Content.Shared.CCVar;
 using NUnit.Framework;
+using Robust.Shared.GameObjects;
 using Robust.Shared.Maths;
 
 namespace Content.Tests.Server._OpenSpace.Light;
@@ -24,10 +25,9 @@ public sealed class SpaceLightColorTest
 
     private static Color Expected(Color srgb)
     {
-#if OPENSPACE_TOOLBOX_SRGB
-        return srgb;
-#else
-        return Color.FromSrgb(srgb);
-#endif
+        // Read the engine assembly's actual version independently of the build symbol.
+        // A stale or incorrect MSBuild choice will therefore fail this test.
+        var engineVersion = typeof(SharedMapSystem).Assembly.GetName().Version!;
+        return engineVersion.Major >= 300 ? srgb : Color.FromSrgb(srgb);
     }
 }
