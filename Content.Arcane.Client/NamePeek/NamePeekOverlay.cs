@@ -123,7 +123,13 @@ public sealed class NamePeekOverlay : Overlay
         {
             var tint = nightVision.LightingColor;
             // Night vision adds a lit baseline before point lights are drawn.
+            // Open-Space-Edit-Start: Toolbox 300 performs the conversion in ColorToLevel.
+#if OPENSPACE_TOOLBOX_SRGB
+            nightVisionFloor = _lightLevel.ColorToLevel(tint) * tint.A;
+#else
             nightVisionFloor = _lightLevel.ColorToLevel(Color.FromSrgb(tint)) * tint.A;
+#endif
+            // Open-Space-Edit-End
         }
 
         args.DrawingHandle.SetTransform(Matrix3x2.Identity);

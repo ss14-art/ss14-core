@@ -14,4 +14,18 @@
   <PropertyGroup Condition="'$(Configuration)' == 'Release'">
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
+  <!-- Open-Space-Start: Keep the color contract valid with either pinned engine during the 300 transition. -->
+  <PropertyGroup>
+    <_OpenSpaceEngineVersionFile>$(MSBuildThisFileDirectory)../RobustToolbox/MSBuild/Robust.Engine.Version.props</_OpenSpaceEngineVersionFile>
+  </PropertyGroup>
+  <Target Name="OpenSpaceSelectColorContract" BeforeTargets="CoreCompile">
+    <XmlPeek XmlInputPath="$(_OpenSpaceEngineVersionFile)" Query="/Project/PropertyGroup/Version/text()">
+      <Output TaskParameter="Result" PropertyName="_OpenSpaceEngineVersion" />
+    </XmlPeek>
+    <Error Condition="'$(_OpenSpaceEngineVersion)' == ''" Text="Cannot determine the pinned RobustToolbox version for the OpenSpace color contract." />
+    <PropertyGroup Condition="$([MSBuild]::VersionGreaterThanOrEquals('$(_OpenSpaceEngineVersion)', '300.0.0'))">
+      <DefineConstants>$(DefineConstants);OPENSPACE_TOOLBOX_SRGB</DefineConstants>
+    </PropertyGroup>
+  </Target>
+  <!-- Open-Space-End -->
 </Project>

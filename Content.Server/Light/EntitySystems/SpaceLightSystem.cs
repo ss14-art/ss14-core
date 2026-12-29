@@ -60,11 +60,17 @@ public sealed partial class SpaceLightSystem : EntitySystem
         }
     }
 
-    private static Color ParseSpaceLightColor(string value)
+    internal static Color ParseSpaceLightColor(string value) // Open-Space-Edit: private > internal for regression tests
     {
         if (!Color.TryFromHex(value, out var color))
             color = Color.FromHex(CCVars.DefaultSpaceLightColor);
 
+        // Open-Space-Edit-Start: Match the pinned engine color contract during the upstream transition.
+#if OPENSPACE_TOOLBOX_SRGB
+        return color;
+#else
         return Color.FromSrgb(color);
+#endif
+        // Open-Space-Edit-End
     }
 }
