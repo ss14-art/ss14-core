@@ -310,6 +310,22 @@ namespace Content.Shared.Atmos
             if (Immutable)
                 return this;
 
+            // Open-Space-Start
+#if RUSTSPACE_REUSE_CLONE_BUFFER
+            // Keep the original array length for nonstandard mixtures.
+            if (Moles.Length == Atmospherics.AdjustedNumberOfGases)
+            {
+                var copy = new GasMixture
+                {
+                    _temperature = _temperature,
+                    Volume = Volume,
+                };
+                Moles.CopyTo(copy.Moles, 0);
+                return copy;
+            }
+#endif
+            // Open-Space-End
+
             var newMixture = new GasMixture()
             {
                 Moles = (float[])Moles.Clone(),

@@ -118,12 +118,37 @@ namespace Content.Server.Atmos.EntitySystems
         {
             if (tile.Air != null)
             {
+                // Open-Space-Edit-Start
+#if RUSTSPACE_LINDA_REUSE
+                tile.AirArchived = ArchiveMixture(tile.Air, tile.AirArchived);
+#else
                 // TODO ATMOS: This is an extremely large hotspot in LINDA, accounting for 1/5th of its time.
                 // Please make GasMixture a struct or use a FauxGasMixture with an InlineArray to handle copying this sanely.
                 tile.AirArchived = new GasMixture(tile.Air);
+#endif
+                // Open-Space-Edit-End
             }
             tile.ArchivedCycle = fireCount;
         }
+
+        // Open-Space-Start
+#if RUSTSPACE_LINDA_REUSE
+        // Requires exclusive ownership of the previous snapshot across archive cycles.
+        internal static GasMixture ArchiveMixture(GasMixture air, GasMixture? snapshot)
+        {
+            if (snapshot == null || snapshot.Immutable ||
+                ReferenceEquals(snapshot, air) || ReferenceEquals(snapshot.Moles, air.Moles) ||
+                snapshot.Moles.Length != Atmospherics.AdjustedNumberOfGases ||
+                air.Moles.Length != snapshot.Moles.Length)
+                return new GasMixture(air);
+
+            snapshot.CopyFrom(air);
+            // CopyFrom leaves the previous cycle's reaction results intact.
+            System.Array.Clear(snapshot.ReactionResults);
+            return snapshot;
+        }
+#endif
+        // Open-Space-End
 
         private void LastShareCheck(TileAtmosphere tile)
         {
